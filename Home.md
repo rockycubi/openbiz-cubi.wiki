@@ -44,3 +44,20 @@ This page includes PDF links of openbiz-cubi googlecode project wiki pages.
 * [Report](https://github.com/rockycubi/cubi-docs/raw/master/docs/googlecode_wiki/openbiz-googlecode-report.pdf)
 
 ## Cubi Advanced Topics
+* [IoC Inversion of Control](https://github.com/rockycubi/cubi-docs/raw/master/docs/googlecode_wiki/openbiz-googlecode-ioc.pdf)
+* [Dashboard](https://github.com/rockycubi/cubi-docs/raw/master/docs/googlecode_wiki/openbiz-googlecode-dashboard.pdf)
+* [Event Observer](https://github.com/rockycubi/cubi-docs/raw/master/docs/googlecode_wiki/openbiz-googlecode-eventobserver.pdf)
+* [i18N Multi Language](https://github.com/rockycubi/cubi-docs/raw/master/docs/googlecode_wiki/openbiz-googlecode-i18n.pdf)
+* [Mobile Support](https://github.com/rockycubi/cubi-docs/raw/master/docs/googlecode_wiki/openbiz-googlecode-mobilesupport.pdf)
+* [Manage Packages](https://github.com/rockycubi/cubi-docs/raw/master/docs/googlecode_wiki/openbiz-googlecode-managepackages.pdf)
+* [Clean URL](https://github.com/rockycubi/cubi-docs/raw/master/docs/googlecode_wiki/openbiz-googlecode-cleanurl.pdf)
+
+## Cubi Integration
+* [Oauth Integration](https://github.com/rockycubi/cubi-docs/raw/master/docs/googlecode_wiki/openbiz-googlecode-oauth.pdf)
+* [Payment Integration](https://github.com/rockycubi/cubi-docs/raw/master/docs/googlecode_wiki/openbiz-googlecode-payment.pdf)
+* [SMS Text Message](https://github.com/rockycubi/cubi-docs/raw/master/docs/googlecode_wiki/openbiz-googlecode-sms.pdf)
+* [Facebook Integration](https://github.com/rockycubi/cubi-docs/raw/master/docs/googlecode_wiki/openbiz-googlecode-facebook.pdf)
+* [Twitter Integration](https://github.com/rockycubi/cubi-docs/raw/master/docs/googlecode_wiki/openbiz-googlecode-twitter.pdf)
+
+## All Topics
+https://github.com/rockycubi/cubi-docs/tree/master/docs/googlecode_wiki
