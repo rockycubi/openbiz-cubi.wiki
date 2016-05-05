@@ -14,6 +14,12 @@ This page includes PDF links of openbiz-cubi googlecode project wiki pages.
 * [Chapter 8 Beyond Development](https://github.com/rockycubi/cubi-docs/raw/master/docs/googlecode_wiki/openbiz-googlecode-learnC8.pdf)
 
 ## Openbiz Framework
+* [Overview](https://github.com/rockycubi/cubi-docs/raw/master/docs/googlecode_wiki/openbiz-googlecode-frameworkoverview.pdf)
+* [Architecture](https://github.com/rockycubi/cubi-docs/raw/master/docs/googlecode_wiki/openbiz-googlecode-frameworkarchitecture.pdf)
+* [Metadata](https://github.com/rockycubi/cubi-docs/raw/master/docs/googlecode_wiki/openbiz-googlecode-frameworkmetadata.pdf)
+* [Data Object](https://github.com/rockycubi/cubi-docs/raw/master/docs/googlecode_wiki/openbiz-googlecode-frameworkdataobj.pdf)
+* [View and Form](https://github.com/rockycubi/cubi-docs/raw/master/docs/googlecode_wiki/openbiz-googlecode-frameworkui.pdf)
+* [Service](https://github.com/rockycubi/cubi-docs/raw/master/docs/googlecode_wiki/openbiz-googlecode-frameworkservice.pdf)
 
 ## Cubi Core 
 
